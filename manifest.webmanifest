@@ -1,0 +1,9 @@
+{
+  "name": "BMS Booking Assistant",
+  "short_name": "BMS Assistant",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#0b1020",
+  "theme_color": "#111827",
+  "description": "A local-first preparation and reminder tool for BookMyShow movie bookings."
+}

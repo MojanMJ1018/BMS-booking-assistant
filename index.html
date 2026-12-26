@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#111827">
+  <title>BMS Booking Assistant</title>
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <main class="shell">
+    <header>
+      <div class="logo">🎟️</div>
+      <div><h1>BMS Booking Assistant</h1><p>Fast preparation for your movie booking</p></div>
+    </header>
+
+    <section class="card">
+      <div class="section-head"><h2>Your booking plan</h2><span class="pill">2 tickets</span></div>
+      <label>BookMyShow event or movie page URL
+        <input id="eventUrl" type="url" placeholder="https://in.bookmyshow.com/..." autocomplete="url">
+      </label>
+      <div class="grid">
+        <label>City / cinema<input id="cinema" placeholder="e.g. Hyderabad · chosen cinema"></label>
+        <label>Show date<input id="showDate" type="date"></label>
+        <label>Show time<input id="showTime" type="time"></label>
+        <label>Booking release time<input id="releaseAt" type="datetime-local"></label>
+      </div>
+      <label>Exact preferred seats
+        <input id="preferredSeats" placeholder="e.g. P12–P13, Gold, middle rows">
+      </label>
+      <label>Backup seat preference
+        <input id="backupSeats" placeholder="e.g. same row, nearest adjacent pair">
+      </label>
+      <button id="saveBtn" class="secondary">Save booking plan</button>
+      <p id="saveStatus" class="muted" aria-live="polite">Your details stay on this device.</p>
+    </section>
+
+    <section class="card">
+      <h2>Release countdown</h2>
+      <div id="countdown" class="countdown">Set a release time above</div>
+      <p id="releaseHint" class="muted">Keep this app open for an on-screen countdown and optional alert. Android may suspend background activity.</p>
+      <div class="actions">
+        <button id="notifyBtn" class="secondary">Enable alerts</button>
+        <button id="openBtn" class="primary">Open BookMyShow</button>
+      </div>
+      <p id="notifyStatus" class="muted" aria-live="polite"></p>
+    </section>
+
+    <section class="card">
+      <h2>Fast booking checklist</h2>
+      <ul class="checklist">
+        <li>Sign in to BookMyShow before the sale.</li>
+        <li>Confirm your cinema, date and showtime.</li>
+        <li>Keep your preferred seat labels and backup pair ready.</li>
+        <li>Follow any official waiting-room or verification instructions.</li>
+        <li>Choose seats and personally approve payment.</li>
+        <li>Check the booking confirmation and ticket details.</li>
+      </ul>
+      <div class="notice"><strong>Important:</strong> This assistant does not query BookMyShow, reserve seats, bypass queues/CAPTCHA, or make payments. It cannot guarantee seat availability. Use only official booking pages and controls.</div>
+    </section>
+    <footer>Local-first helper · No BookMyShow credentials or payment details are collected.</footer>
+  </main>
+  <script src="app.js"></script>
+</body>
+</html>
